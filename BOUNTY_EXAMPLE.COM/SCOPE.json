@@ -1,0 +1,15 @@
+{
+    "company": "example.com",
+    "in_scope": [
+        "*.example.com",
+        "api.example.com"
+    ],
+    "out_of_scope": [
+        "blog.example.com"
+    ],
+    "requirements": [
+        "Provide detailed steps to reproduce.",
+        "Include HTTP request/response dumps.",
+        "Demonstrate impact without accessing user data."
+    ]
+}

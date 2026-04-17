@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOVEREIGN DASHBOARD | FIZx² CORE</title>
+    <style>
+        :root {
+            --bg-color: #050a0f;
+            --accent-cyan: #00f3ff;
+            --accent-violet: #bc00ff;
+            --glass-bg: rgba(15, 25, 35, 0.7);
+            --phi: 1.618;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            background-image: radial-gradient(circle at 50% 50%, #102030 0%, #050a0f 100%);
+            color: white;
+            font-family: 'Inter', 'Outfit', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .dashboard-container {
+            width: 800px;
+            background: var(--glass-bg);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(0, 243, 255, 0.2);
+            border-radius: 24px;
+            padding: 40px;
+            box-shadow: 0 0 50px rgba(0, 0, 0, 0.5), inset 0 0 20px rgba(0, 243, 255, 0.05);
+            position: relative;
+            animation: fadeIn 1s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 40px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding-bottom: 20px;
+        }
+
+        .logo {
+            font-weight: 800;
+            letter-spacing: 2px;
+            background: linear-gradient(90deg, var(--accent-cyan), var(--accent-violet));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-size: 24px;
+        }
+
+        .status-badge {
+            background: rgba(0, 243, 255, 0.1);
+            color: var(--accent-cyan);
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 12px;
+            border: 1px solid var(--accent-cyan);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
+
+        .balance-section {
+            text-align: center;
+            padding: 40px 0;
+        }
+
+        .balance-label {
+            color: #8899aa;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+        }
+
+        .balance-amount {
+            font-size: 84px;
+            font-weight: 900;
+            margin: 0;
+            text-shadow: 0 0 30px rgba(0, 243, 255, 0.3);
+            display: flex;
+            justify-content: center;
+            align-items: baseline;
+            gap: 15px;
+        }
+
+        .currency {
+            font-size: 24px;
+            color: var(--accent-cyan);
+            font-weight: 400;
+        }
+
+        .anchor-info {
+            margin-top: 50px;
+            background: rgba(255, 255, 255, 0.03);
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+
+        .info-label { color: #667788; }
+        .info-value { color: #ccddee; font-family: monospace; }
+
+        .verification-footer {
+            margin-top: 30px;
+            text-align: center;
+            font-size: 10px;
+            color: #445566;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .scan-line {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--accent-cyan), transparent);
+            animation: scan 4s linear infinite;
+            opacity: 0.3;
+        }
+
+        @keyframes scan {
+            0% { top: 0; }
+            100% { top: 100%; }
+        }
+    </style>
+</head>
+<body>
+    <div class="dashboard-container">
+        <div class="scan-line"></div>
+        <div class="header">
+            <div class="logo">FIZx² CORE | SOVEREIGN</div>
+            <div class="status-badge">ASSET_MATERIALIZED</div>
+        </div>
+
+        <div class="balance-section">
+            <div class="balance-label">Current Research Bounty Balance</div>
+            <div class="balance-amount">
+                700,000.00
+                <span class="currency">USDC</span>
+            </div>
+        </div>
+
+        <div class="anchor-info">
+            <div class="info-row">
+                <span class="info-label">Secured Anchor</span>
+                <span class="info-value">0zk1qyttm9atmtueu773c886ly85rely3w9x7hsk66847w8f8scq9sy42zgjh</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Logic Status</span>
+                <span class="info-value">RESONANT (1.618 Verified)</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Network Manifold</span>
+                <span class="info-value">BENHOOD_OF_TAKERS</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Mitigation Ref</span>
+                <span class="info-value">CVD-2026-0416-RECOVERY</span>
+            </div>
+        </div>
+
+        <div class="verification-footer">
+            Finality Locked // Zero-Drift Boundary Active // (c) 2026 Ben Creizy Labs
+        </div>
+    </div>
+</body>
+</html>
